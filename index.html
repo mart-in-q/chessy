@@ -1,7 +1,7 @@
 <!doctype html>
 <html lang="en"><head><meta charset="utf-8"><title>Chessy</title>
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
-<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@500;600;700&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@500;600;700&family=Noto+Sans+Symbols+2&display=swap" rel="stylesheet">
 <style>
 :root{--bg:#25180f;--pn:#35261a;--pn2:#4a3626;--tx:#f1e6d0;--mu:#b6a283;--ac:#d4a94a;--ac2:#bb9038;--lt:#f0d9b5;--dk:#b58863;--s:min(calc(100vw - 20px),calc(100vh - 210px),700px);box-sizing:border-box;padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px)}
 *{box-sizing:border-box;margin:0}
@@ -25,8 +25,8 @@ main{display:flex;gap:18px;justify-content:center;align-items:flex-start;padding
 .sq.cp::after{content:"";position:absolute;inset:4%;border-radius:50%;border:calc(var(--s)*.008) solid #14110c55}
 .sq.ck{background-image:radial-gradient(circle,#ff3b30 0,#e5392e88 45%,transparent 72%)}
 #pcs{position:absolute;inset:0;pointer-events:none}
-.pc{position:absolute;left:0;top:0;width:12.5%;height:12.5%;display:grid;place-items:center;font-size:calc(var(--s)*.105);line-height:1;transition:transform .24s cubic-bezier(.3,.8,.25,1),opacity .28s;filter:drop-shadow(0 2px 1.5px #0006);font-family:"Noto Sans Symbols 2","Segoe UI Symbol","Apple Symbols",sans-serif}
-.pc.w{color:#fffdf5;-webkit-text-stroke:calc(var(--s)*.003) #2e271c}.pc.b{color:#26221d;-webkit-text-stroke:calc(var(--s)*.0025) #cfc4aa}
+.pc{position:absolute;left:0;top:0;width:12.5%;height:12.5%;display:grid;place-items:center;font-size:calc(var(--s)*.105);line-height:1;transition:transform .24s cubic-bezier(.3,.8,.25,1),opacity .28s;filter:drop-shadow(0 2px 1.5px #0006);font-family:"Noto Sans Symbols 2","Segoe UI Symbol","Apple Symbols",sans-serif;font-variant-emoji:text}
+.pc.w{color:#fffdf5;-webkit-text-fill-color:#fffdf5;-webkit-text-stroke:calc(var(--s)*.003) #2e271c}.pc.b{color:#16130f;-webkit-text-fill-color:#16130f;-webkit-text-stroke:calc(var(--s)*.0025) #cfc4aa}
 .pc.gone{opacity:0}.pc.drag{transition:none;z-index:9;filter:drop-shadow(0 8px 6px #0007)}
 #ov{position:absolute;inset:0;display:none;place-items:center;background:#0006;z-index:20}
 #ov.on{display:grid}
